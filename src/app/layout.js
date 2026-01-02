@@ -1,4 +1,5 @@
 import "./globals.css";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata = {
   title: "For Muskan 💖",
@@ -10,6 +11,7 @@ export default function RootLayout({ children }) {
     <html lang="en" suppressHydrationWarning>
       <body className={`antialiased`}>
         {children}
+        <SpeedInsights />
       </body>
     </html>
   );
